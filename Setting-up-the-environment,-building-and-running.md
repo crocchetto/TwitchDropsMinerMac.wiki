@@ -29,6 +29,26 @@ In one `apt install` command:
 ```sh
 sudo apt install git python3-tk python3-pip python3-venv libayatana-appindicator3-1 gir1.2-ayatanaappindicator3-0.1 python3-dev libcairo2-dev python3-cairo-dev libgirepository1.0-dev pkg-config gcc
 ```
+
+## macOS
+
+To set up the development environment, you will need to install both Git and Python 3 with tkinter support.
+
+There are two ways to accomplish that:
+
+**1. Manual installation**
+The easiest way to install Git is to open the Terminal app and simply type `git`. If it is not already installed, macOS will prompt you to install the "Command Line Developer Tools". Just click "Install" and follow the on-screen instructions.
+Alternatively, you can trigger this prompt by running:
+```sh
+xcode-select --install
+```
+For Python you can download the official macOS installer from the [Python website](https://www.python.org/downloads/macos/). Run the downloaded `.pkg` file and follow the simple installation wizard.
+
+**2. Homebrew**
+If you have already [Homebrew](https://brew.sh/) as your package manager, you can install both requirements by opening your terminal and running: 
+```sh
+brew install git python-tk
+```
 ---
 
 # Setup the environment
